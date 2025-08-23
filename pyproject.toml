@@ -1,0 +1,18 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram==2.25.1",
+    "aiohttp>=3.8.6",
+    "flask>=3.1.1",
+    "pillow>=11.3.0",
+    "psutil>=7.0.0",
+    "pyjwt>=2.10.1",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.1.1",
+    "qrcode>=8.2",
+    "requests>=2.32.5",
+    "werkzeug>=3.1.3",
+]
